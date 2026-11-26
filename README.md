@@ -1,24 +1,31 @@
-# negocio-do-zero
+# skills-rumo-profissional
 
-Skill para Claude que leva uma pessoa leiga **do zero até uma tese de negócio validada no Brasil**.
+Família de skills para Claude que ajuda uma pessoa a decidir **qual rumo profissional seguir no Brasil**: empreender ou investir numa carreira.
 
-## O que faz
-1. **Diagnóstico de perfil** — até 9 perguntas (recursos, fôlego, risco, modo de trabalho, motivação, trunfos). Sem testes de personalidade.
-2. **Mapa de perfil** em 3 linhas, confirmado pela pessoa, com alerta honesto quando empreender agora não é uma boa ideia.
-3. **3–5 ideias sob medida**, cada uma com a justificativa ligada às respostas.
-4. **Pesquisa de mercado** das favoritas — demanda, concorrência, barreiras — com fontes datadas.
-5. **Formalização** (MEI / ME no Simples / reforma tributária) com dados verificados.
-6. **Doc de tese** com veredito e plano de teste de 30 dias.
+| Skill | Para quem | Entrega |
+|---|---|---|
+| [`negocio-do-zero`](negocio-do-zero/) | Quem quer abrir um negócio, com ou sem ideia | Doc de tese: perfil, ideias, mercado, formalização (MEI/Simples) e plano de 30 dias |
+| [`carreira-sob-medida`](carreira-sob-medida/) | Quem escolhe a primeira formação ou quer mudar de área | Doc com comparativo de 2–3 caminhos (CLT, concurso, autônomo, remoto) e plano de 90 dias |
+
+As duas começam com o mesmo tipo de **diagnóstico de perfil**: perguntas de múltipla escolha sobre recursos, fôlego, risco, modo de trabalho, motivação e trunfos, sem testes de personalidade. Uma encaminha para a outra quando o perfil indica o outro caminho.
+
+## Princípios comuns
+- Todo número com fonte e data; nada inventado.
+- Dados que envelhecem ficam em anexos datados dentro de cada `SKILL.md`.
+- LGPD: valores em faixas, sem CPF, saúde ou família; cuidado redobrado com menores de 18.
+- A decisão é sempre da pessoa.
 
 ## Como instalar
-- **claude.ai:** Configurações → Capacidades → Skills → enviar o `SKILL.md` (ou uma pasta zipada contendo-o).
-- **Claude Code:** copie a pasta para `~/.claude/skills/negocio-do-zero/`.
+- **claude.ai:** Configurações → Capacidades → Skills → envie o `SKILL.md` da skill desejada (ou a pasta zipada).
+- **Claude Code:** copie a pasta da skill para `~/.claude/skills/`.
+
+Instale as duas para que o encaminhamento entre elas funcione.
 
 ## Manutenção
-Os dados de formalização (Anexo B do `SKILL.md`) foram verificados em **26/11/2026** e mudam com o tempo (limite do MEI, salário mínimo, regras do CGSN). Confira o `REGISTRO.md` para as pendências.
+Cada pasta tem um `REGISTRO.md` com especificação, decisões, testes, changelog e pendências. Dados verificados em 26/11/2026.
 
 ## Aviso
-Conteúdo informativo. Não substitui orientação de contador, advogado ou consultor.
+Conteúdo informativo. Não substitui orientação de contador, advogado, consultor ou orientador de carreira.
 
 ## Licença
 MIT — veja [LICENSE](LICENSE).

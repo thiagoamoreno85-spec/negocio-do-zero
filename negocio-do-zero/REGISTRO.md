@@ -2,6 +2,7 @@
 
 ## Changelog
 - **v1.0 (26/11/2026):** primeira versão.
+- **26/11/2026:** publicada em repositório público — https://github.com/thiagoamoreno85-spec/negocio-do-zero (MIT; SKILL.md, README, REGISTRO, LICENSE). Toda alteração futura da skill deve ser refletida lá.
 
 ## Especificação aprovada
 | Campo | Definição |
